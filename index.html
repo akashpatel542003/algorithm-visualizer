@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Algorithm Visualizer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <div class="bg-glow"></div>
+
+  <header>
+
+    <h1>⚡ Algorithm Visualizer</h1>
+
+    <p class="subtitle">
+      Visualize Sorting Algorithms in Real Time
+    </p>
+
+  </header>
+
+  <section class="controls">
+
+    <button id="generate">
+      🎲 Generate Array
+    </button>
+
+    <div class="slider-box">
+
+      <label for="size">
+        📊 Array Size
+      </label>
+
+      <input
+        type="range"
+        id="size"
+        min="10"
+        max="80"
+        value="30"
+      />
+
+    </div>
+
+    <div class="slider-box">
+
+      <label for="speed">
+        ⚡ Speed
+      </label>
+
+      <input
+        type="range"
+        id="speed"
+        min="1"
+        max="200"
+        value="50"
+      />
+
+    </div>
+
+    <div class="algo-buttons">
+
+      <button id="bubble">
+        🫧 Bubble Sort
+      </button>
+
+      <button id="selection">
+        🎯 Selection Sort
+      </button>
+
+      <button id="insertion">
+        📥 Insertion Sort
+      </button>
+
+      <button id="merge">
+        🔀 Merge Sort
+      </button>
+
+      <button id="quick">
+        🚀 Quick Sort
+      </button>
+
+    </div>
+
+  </section>
+
+  <section class="visualizer-section">
+
+    <div id="array-container"></div>
+
+  </section>
+
+  <footer>
+
+    <p>
+      Built with ❤️ using HTML, CSS & JavaScript
+    </p>
+
+  </footer>
+
+  <script src="utils/sleep.js"></script>
+  <script src="utils/swap.js"></script>
+  <script src="utils/barUtils.js"></script>
+
+  <script src="algorithms/bubble.js"></script>
+  <script src="algorithms/selection.js"></script>
+  <script src="algorithms/insertion.js"></script>
+  <script src="algorithms/merge.js"></script>
+  <script src="algorithms/quick.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
